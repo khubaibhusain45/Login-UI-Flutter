@@ -40,7 +40,8 @@ class HomeScreen extends StatelessWidget {
       body: Center(
         child: Container(
           height: 390,
-          width: 500,
+          width: 450,
+          margin: EdgeInsets.all(12),
           child: Card(
             elevation: 6,
             color: Colors.transparent,
